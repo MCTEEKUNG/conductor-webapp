@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Local data / AI weights (excluded from WebApp repo)
+runs/
+data/
+research/
+notebooks/
+artifacts/
